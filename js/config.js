@@ -3,8 +3,8 @@
    anyone can actually read or write. Public visitors can read bikes and submit
    an enquiry, nothing else. Staff sign in on /admin to manage stock. */
 window.MOTOWORX = {
-  supabaseUrl: 'https://bffddgypusotsdwpaliy.supabase.co',
-  supabaseKey: 'sb_publishable_p1PXdYSrDVuqopFeO0HWTA_CG7-l-WV',
+  supabaseUrl: 'https://wngtouiitdwxpndxnjnp.supabase.co',
+  supabaseKey: 'sb_publishable_pLe03Xuv1NgBF7vb-eZO8Q_oOd8a7h4',
   phone: '027 338 4620',
   phoneHref: 'tel:+64273384620',
   /* Website enquiries are emailed here as well as saved for /admin.
