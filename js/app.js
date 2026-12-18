@@ -34,15 +34,6 @@
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
 
-  /* Gmail compose built at runtime so the address is never literal in the markup */
-  document.querySelectorAll('a[data-gmail]').forEach(function (a) {
-    var to = a.getAttribute('data-user') + '@' + a.getAttribute('data-domain');
-    a.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) +
-      '&su=' + encodeURIComponent('Enquiry for Motoworx Winton');
-    a.target = '_blank';
-    a.rel = 'noopener';
-    if (a.hasAttribute('data-showaddr')) a.textContent = to;
-  });
 
   /* Reveal on scroll */
   var rv = document.querySelectorAll('.rv');
